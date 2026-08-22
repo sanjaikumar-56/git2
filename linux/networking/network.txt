@@ -7,3 +7,5 @@ NAT
 NACL
 Security Groups
 Network access control lists
+SSH
+network address translation
