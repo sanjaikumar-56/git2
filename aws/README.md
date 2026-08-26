@@ -5,3 +5,4 @@ IAM
 Lambda
 RDS
 CloudWtch
+- sns
